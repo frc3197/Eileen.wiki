@@ -4,4 +4,5 @@
 4. Go to "Firmware" and click "Load Firmware."
 5. Select the latest firmware. The imaging should take a few moments.
 6. Go back to the "Basic" tab and set Idle Mode to "Brake." This is what we'll usually want. If the situation calls for it, we'll want the Idle Mode to be on "Coast" but this probably won't be needed.
-7. The REV Spark Max is now properly imaged. 
+7. The "CAN ID" Field lets us name the motor controller. Set to the number you want the motor controller to be. Usually corresponds to the number that electrical has already labelled the motor controller with.
+8. The REV Spark Max is now properly imaged. 
