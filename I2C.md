@@ -6,5 +6,7 @@ The REV Color Sensor V2 is a line sensor that uses I2C to communicate. WPILib co
 `0x00` is the enable register.
 ## Resources
 [Chief Delphi Issue Forum](https://www.chiefdelphi.com/t/rev-color-sensor-v2-and-roborio-communication/342075)
+
 [Full Documentation for REV Color Sensor V2](http://www.revrobotics.com/content/docs/TMD3782_v2.pdf)
+
 [Full Github Issue Thread](https://github.com/frc3197/2019-FRC/issues/1)
